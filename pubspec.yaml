@@ -1,5 +1,5 @@
 name: s11_app_flutter_fventas
-description: "App Fuerza de Ventas — Banco Andino. Oficiales de credito en campo."
+description: "App Fuerza de Ventas — Mibanco. Oficiales de credito en campo."
 publish_to: 'none'
 version: 0.1.0
 
@@ -91,3 +91,5 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/brand/

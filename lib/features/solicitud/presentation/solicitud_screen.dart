@@ -441,8 +441,8 @@ class _PasoCondiciones extends StatelessWidget {
         Slider(
           value: monto,
           min: 500,
-          max: 150000,
-          divisions: 299,
+          max: 300000,
+          divisions: 599,
           activeColor: AppColors.primary,
           label: Formatters.soles(monto),
           onChanged: onMonto,

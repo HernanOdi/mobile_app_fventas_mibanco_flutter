@@ -23,7 +23,7 @@ class Simulador {
   static SimulacionCredito calcular({
     required double monto,
     required int plazoMeses,
-    double teaPorcentaje = 40,
+    double teaPorcentaje = 43.92,
   }) {
     if (monto <= 0 || plazoMeses <= 0) {
       return SimulacionCredito(

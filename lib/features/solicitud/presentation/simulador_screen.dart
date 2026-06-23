@@ -34,8 +34,8 @@ class _SimuladorScreenState extends ConsumerState<SimuladorScreen> {
           Slider(
             value: _monto,
             min: 500,
-            max: 150000,
-            divisions: 299,
+            max: 300000,
+            divisions: 599,
             activeColor: AppColors.primary,
             label: Formatters.soles(_monto),
             onChanged: (v) => setState(() => _monto = v),
@@ -67,8 +67,11 @@ class _SimuladorScreenState extends ConsumerState<SimuladorScreen> {
           ),
           const SizedBox(height: 8),
           Center(
-            child: Text('TEA referencial ${sim.teaReferencial}%',
-                style: const TextStyle(color: AppColors.textSecondary)),
+            child: Text(
+              'Tarifario V222: Capital de trabajo TEA 16.49% - 114.13%. Referencial ${sim.teaReferencial}%',
+              textAlign: TextAlign.center,
+              style: const TextStyle(color: AppColors.textSecondary),
+            ),
           ),
           const SizedBox(height: 20),
           FilledButton.icon(

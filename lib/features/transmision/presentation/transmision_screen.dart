@@ -107,6 +107,9 @@ class _TransmisionScreenState extends ConsumerState<TransmisionScreen> {
                       Text('Expediente ${_creada!.numeroExpediente}',
                           style: const TextStyle(
                               fontWeight: FontWeight.bold, fontSize: 16)),
+                      const Text('Solicitud registrada y encolada en sync_outbox.',
+                          textAlign: TextAlign.center,
+                          style: TextStyle(color: AppColors.textSecondary)),
                       const Text('Tiempo estimado de respuesta: 24 h',
                           style: TextStyle(color: AppColors.textSecondary)),
                       const SizedBox(height: 12),

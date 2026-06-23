@@ -172,7 +172,7 @@ class _DetalleSheetState extends ConsumerState<_DetalleSheet> {
         build: (_) => pw.Column(
           crossAxisAlignment: pw.CrossAxisAlignment.start,
           children: [
-            pw.Text('Banco Andino — Estado de solicitud',
+            pw.Text('Mibanco — Estado de solicitud',
                 style: pw.TextStyle(
                     fontSize: 18, fontWeight: pw.FontWeight.bold)),
             pw.Divider(),

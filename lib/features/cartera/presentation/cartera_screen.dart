@@ -13,7 +13,7 @@ import '../../auth/presentation/login_viewmodel.dart';
 import '../../solicitud/data/solicitud_local_datasource.dart';
 import '../../../shared/widgets/cliente_card.dart';
 import '../../../shared/widgets/gradient_app_bar.dart';
-import '../../../shared/widgets/logo_andino.dart';
+import '../../../shared/widgets/logo_mibanco.dart';
 import '../domain/cartera_model.dart';
 import 'cartera_viewmodel.dart';
 
@@ -341,7 +341,7 @@ class _Drawer extends ConsumerWidget {
             accountEmail: Text(perfil.label),
             currentAccountPicture: const CircleAvatar(
               backgroundColor: Colors.white,
-              child: LogoAndino(size: 40),
+              child: LogoMibanco(size: 40),
             ),
           ),
           ...items.map((it) => ListTile(

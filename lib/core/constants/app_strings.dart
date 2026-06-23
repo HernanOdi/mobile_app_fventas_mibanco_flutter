@@ -6,8 +6,8 @@ class AppStrings {
   AppStrings._();
 
   // App / marca
-  static const String appName = 'Banco Andino — Fuerza de Ventas';
-  static const String entidad = 'Banco Andino';
+  static const String appName = 'Mibanco — Fuerza de Ventas';
+  static const String entidad = 'Mibanco';
 
   // Auth (M0)
   static const String loginTitle = 'Iniciar sesion';
